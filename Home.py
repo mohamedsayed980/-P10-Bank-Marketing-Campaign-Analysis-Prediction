@@ -40,7 +40,7 @@ st.markdown("""
 st.markdown("""
 <div class="hero">
   <h1>🏦 Bank Marketing Campaign Analysis</h1>
-  <p>End-to-end ML pipeline · 45,211 clients · UCI Bank Marketing · M3 Portfolio · Project 10 of 12</p>
+  <p>End-to-end ML pipeline · 45,211 clients · UCI Bank Marketing · M3 Portfolio · Project 10 of 13</p>
 </div>""", unsafe_allow_html=True)
 
 c1,c2,c3,c4,c5 = st.columns(5)
